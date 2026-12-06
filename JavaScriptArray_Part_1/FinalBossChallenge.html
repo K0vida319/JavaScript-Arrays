@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Final Boss Challenge </title>
+</head>
+<body>
+    
+    <script>
+        let arr1 = ["Java", 100, ["HTML", "CSS"]];
+        let arr2 = [true, ["JavaScript", "React"],function() 
+                        { console.log("Welcome to JavaScript Arrays");}];
+        
+// ["Java", 100, ["HTML", "CSS"], true, ["JavaScript", "React"],function() 
+//                  { console.log("Welcome to JavaScript Arrays");}];
+        
+        let finalArray = [...arr1, ...arr2];
+        document.write(finalArray[0]+" <br> "+finalArray[2][1]+" <br> "+finalArray[3]+" <br> "+finalArray[4][1]+" <br> "+finalArray[5]()+"<br><br>");
+        
+        let [x, y] = finalArray;
+        let result = [x, y];
+        
+        document.write("["+result+"]");
+
+        console.log(finalArray[0]+"\n"+finalArray[2][1]+"\n"+finalArray[3]+"\n"+finalArray[4][1]+"\n"+finalArray[5]()+"\n");
+        console.log(result);
+    </script>
+</body>
+</html>
