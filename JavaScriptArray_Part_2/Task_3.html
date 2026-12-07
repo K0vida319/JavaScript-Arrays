@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Names</title>
+</head>
+<body>
+    <script>
+        var array = ["Ravi","Suresh","Anil","Mahesh","Kiran","Ravi"]
+        console.log(array);
+        document.write(array.join(" , "));
+        document.write("<br><br>");
+
+//	1) First occurrence index of "Ravi"
+        document.write(array.indexOf("Ravi"));
+        document.write("<br><br>");
+
+// 	2) Last occurrence index of "Ravi"
+        document.write(array.lastIndexOf("Ravi"));
+        document.write("<br><br>");
+
+//  3) Elements from index 2 to index 5.
+        document.write(array.slice(2,6).join(" , "));
+        document.write("<br><br>");
+
+//	4) Print all names using "for...of"
+        for(var i of array){
+            document.write(i+" ");
+        }
+    </script>
+</body>
+</html>

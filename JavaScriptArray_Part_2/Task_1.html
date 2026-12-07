@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Student Marks Filte </title>
+</head>
+<body>
+    <script>
+        
+        var marks;
+        marks = [35, 78, 91, 24, 67, 89, 45];
+        marks.forEach(element => {
+            document.write(element+" , "); 
+        });
+        document.write("<br><br>");
+        
+        let passed = marks.filter(marks => marks>=35);
+        document.write(passed.join(" , "));
+
+        document.write("<br><br>");
+
+        let firstDistinction = marks.find(marks => marks>=75);
+        document.write(firstDistinction);
+
+    </script>
+</body>
+</html>

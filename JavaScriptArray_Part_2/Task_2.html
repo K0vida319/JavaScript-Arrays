@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Product Management </title>
+</head>
+<body>
+    <script>
+        var array = ["Laptop","Mouse","Keyboard"];
+        console.log(array);
+        document.write(array.join(" , "));
+        document.write("<br><br>");
+
+//	1) Add "Monitor" at the end.
+        array.push("Monitor");        
+        console.log(array);
+        document.write(array.join(" , "));
+        document.write("<br><br>");
+        
+//	2) Add "CPU" at the beginning.
+        array.unshift("CPU");
+        console.log(array);
+        document.write(array);
+        document.write("<br><br>");
+
+//  3) Replace "Mouse" with "Speaker" using "splice()".
+        array.splice(2, 1, "Speaker");
+        console.log(array);
+        document.write(array.join(" , "));
+        document.write("<br><br>");
+
+//	4) Remove the last element.
+        array.pop();
+        console.log(array);
+        document.write(array.join(" , "));
+        document.write("<br><br>");
+
+//	5) Print the final array.
+        document.write("Final Array");
+        document.write(array.join(" , "));
+
+    </script>
+</body>
+</html>
